@@ -1,0 +1,8 @@
+-r requirements/core.txt
+-r requirements/database.txt
+-r requirements/ai.txt
+-r requirements/rag.txt
+-r requirements/docs.txt
+-r requirements/extra.txt
+-r requirements/dev.txt
+-r requirements/optional.txt

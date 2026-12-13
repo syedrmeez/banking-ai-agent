@@ -1,0 +1,4 @@
+google-genai==1.31.0
+langgraph==0.6.6
+langgraph-checkpoint-postgres==2.0.21
+langchain-core==0.3.75

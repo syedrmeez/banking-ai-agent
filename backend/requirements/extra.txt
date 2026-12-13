@@ -1,0 +1,6 @@
+# Add NEW packages here.
+# This is the last dependency layer, so adding a package here rebuilds only
+# this layer - all packages installed in the layers above stay cached.
+#
+# Example:
+# some-new-package==1.2.3

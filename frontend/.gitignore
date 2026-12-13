@@ -1,0 +1,8 @@
+# .gitignore for frontend
+node_modules
+.next
+out
+build
+.env*.local
+.DS_Store
+*.log
